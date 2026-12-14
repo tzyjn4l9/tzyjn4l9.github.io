@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春潮_春潮品牌官方网站_春潮设计与春日影像</title>
+<meta name="description" content="春潮品牌官方网站，专注春日影像、春潮设计与生活方式内容，提供灵感专题、活动资讯与创作服务，与你一起迎接每一次春潮涌动。">
+<meta name="keywords" content="春潮,春潮品牌,春潮设计,春日影像,春潮生活方式">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a6b;
+  --brand-deep:#14584d;
+  --brand-light:#e6f4f0;
+  --accent:#e8743b;
+  --accent-light:#fdeee5;
+  --ink:#17262b;
+  --ink-soft:#4b6169;
+  --line:#d6e3e0;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,88,77,.08);
+  --shadow-hover:0 18px 44px rgba(20,88,77,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:999;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.35rem;font-weight:800;color:var(--brand-deep);letter-spacing:.06em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#49b6a3,var(--brand) 70%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(31,122,107,.35);
+}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.45rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:2.75rem;height:2.75rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:.28rem;
+}
+.nav-toggle span{width:1.25rem;height:2px;background:var(--brand-deep);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:linear-gradient(135deg,#eef8f5 0%,#f7fbfa 45%,#fdf3ec 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.18em;color:var(--brand);
+  background:#fff;border:1px solid var(--line);padding:.3rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:800;color:var(--brand-deep)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.97rem;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,122,107,.3)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;
+}
+.hero-badge strong{color:var(--brand-deep);font-size:1.25rem;display:block;line-height:1.1}
+.hero-badge span{font-size:.78rem;color:var(--ink-soft)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* section shell */
+.section{padding:clamp(2.8rem,6vw,4.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-tag{font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-deep);margin-top:.4rem}
+.section-head p{color:var(--ink-soft)}
+
+/* feature grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfded6}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.3rem 1.35rem 1.5rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.14rem;color:var(--brand-deep)}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+.tag-list{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{font-size:.74rem;background:var(--brand-light);color:var(--brand-deep);padding:.18rem .62rem;border-radius:999px;font-weight:600}
+.tag.warm{background:var(--accent-light);color:#b3552a}
+
+/* filter + search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.88rem;
+  color:var(--ink-soft);transition:all .22s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;min-width:min(260px,100%);flex:1;max-width:320px}
+.search-box input{
+  width:100%;padding:.62rem 1rem .62rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,122,107,.12)}
+.search-box svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);width:1rem;height:1rem;stroke:var(--ink-soft)}
+.no-result{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);grid-column:1/-1}
+
+/* story / overview */
+.overview{background:linear-gradient(180deg,#fff,#f4faf8);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.overview img{border-radius:20px;box-shadow:var(--shadow)}
+.overview h2{font-size:clamp(1.5rem,3vw,2.05rem);color:var(--brand-deep)}
+.check-list li{position:relative;padding-left:1.8rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:var(--brand-light);border:2px solid var(--brand);
+}
+
+/* timeline / news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  transition:box-shadow .28s,transform .28s;
+}
+.news-item:hover{box-shadow:var(--shadow-hover);transform:translateX(4px)}
+.news-date{font-size:.82rem;color:var(--brand);font-weight:700;white-space:nowrap;background:var(--brand-light);padding:.35rem .7rem;border-radius:10px}
+.news-item h3{font-size:1.02rem;margin:0 0 .2rem;color:var(--brand-deep)}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--ink-soft);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:#fff;transition:all .22s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[data-liked="true"]{background:var(--accent-light);border-color:var(--accent);color:#b3552a;font-weight:600}
+.heart{font-size:.95rem;line-height:1}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.3rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{font-size:1.25rem;color:var(--brand);transition:transform .3s;flex-shrink:0}
+.faq-item[data-open="true"] .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.3rem 1.15rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#2f9682);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);text-align:center;
+  box-shadow:0 20px 50px rgba(20,88,77,.25);
+}
+.cta h2{color:#fff;font-size:clamp(1.5rem,3vw,2.1rem)}
+.cta p{color:rgba(255,255,255,.86);max-width:38rem;margin:0 auto 1.6rem}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent-light);color:#a94c22}
+
+/* footer */
+.site-footer{background:#12333d;color:#c6d8dc;padding:3rem 0 1.8rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#c6d8dc;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#5fd0ba}
+.site-footer li{margin-bottom:.5rem}
+.footer-logo{font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+.footer-desc{font-size:.9rem;line-height:1.8;max-width:24rem}
+.footer-bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fa9af}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,122,107,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12333d;color:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:clamp(1.9rem,5vw,2.6rem)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(20,88,77,.1);display:none;padding:.6rem 5vw 1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem .9rem;border-radius:10px}
+  .hero-grid,.overview-grid,.grid-2{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-stats{gap:1.4rem}
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-item .like-btn{justify-self:start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .filter-bar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:.5rem;bottom:.6rem}
+  .logo{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"春潮",
+  "url":"https://www.chunchao.example/",
+  "description":"春潮品牌官方网站，聚焦春日影像、春潮设计与生活方式内容，提供灵感专题、活动资讯与创作服务。",
+  "sameAs":["https://www.chunchao.example/blog","https://www.chunchao.example/events"],
+  "knowsAbout":["春潮","春潮设计","春日影像","春潮生活方式"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="春潮 首页">
+      <span class="logo-mark" aria-hidden="true">潮</span>
+      <span>春潮</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或折叠导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌介绍</a></li>
+        <li><a href="#topics">影像专题</a></li>
+        <li><a href="#news">春潮资讯</a></li>
+        <li><a href="#service">创作服务</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">SPRING TIDE · 春潮</span>
+        <h1>让每一次<em>春潮</em>涌动，都被认真记录</h1>
+        <p class="hero-lead">春潮是一家以春日影像与生活美学为核心创作内容的品牌。我们相信季节的更替会带来新的视角、新的关系与新的表达，因此把镜头、设计与文字放在同一个语境里，去呈现一场关于春潮的持续观察。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览春潮专题</a>
+          <a class="btn btn-ghost" href="#contact">预约合作沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>春日影像专题</span></div>
+          <div><strong>36</strong><span>合作创作团队</span></div>
+          <div><strong>8 年</strong><span>春潮内容实践</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80" alt="春日暖阳下盛开的樱花草丛，呈现春潮主题的明亮氛围" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">
+          <span aria-hidden="true">🌸</span>
+          <div><strong>春潮 2026</strong><span>春季企划已启动</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="brand">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">BRAND</span>
+        <h2>关于春潮：把季节的温度做成可以分享的内容</h2>
+        <p>春潮不只是一个名字，更是一种对时间的态度。我们把春日里的光线、风、人与场景组织成可被观看的影像与可被阅读的文字，让关于春潮的想象拥有真实的落点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=900&q=80" alt="摄影师在春日户外拍摄春潮主题人像，记录自然光线下的瞬间" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">影像</span><span class="tag warm">纪实</span></div>
+            <h3>春潮影像语言</h3>
+            <p>从清晨的薄雾到傍晚的逆光，春潮影像强调真实的空气感与层次感。我们以自然光为主、克制的后制为辅，让画面保留季节本身的呼吸节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=900&q=80" alt="春日手作与设计稿摆放在木桌上，体现春潮设计的细腻质感" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">设计</span><span class="tag warm">美学</span></div>
+            <h3>春潮设计提案</h3>
+            <p>围绕春潮主题的品牌视觉、包装与空间物料设计，我们用低饱和的绿与暖橙建立识别度，在留白与秩序之间找到属于春天的轻盈感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=900&q=80" alt="春日户外生活方式场景，人们在绿意中享受春潮季节的慢时光" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">生活方式</span><span class="tag warm">日常</span></div>
+            <h3>春潮生活方式</h3>
+            <p>我们关注春日里的日常选择：一杯茶、一段散步、一次短途旅行。春潮希望用内容启发更多人，把季节的变化重新写进自己的生活节奏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section overview" id="topics">
+    <div class="container">
+      <div class="overview-grid">
+        <div>
+          <span class="section-tag">TOPICS</span>
+          <h2>春潮专题库：按主题查找春日灵感</h2>
+          <p>春潮专题库汇集了我们过去数年的内容积累，覆盖人像、城市、自然、器物与节庆等方向。每一篇春潮专题都经过编辑与摄影师的共同打磨，力求在细节与观点上提供可参考的价值。</p>
+          <ul class="check-list">
+            <li>春潮人像：以人物状态为核心的春日肖像计划</li>
+            <li>春潮城市：记录不同城市在春季的公共空间与街角</li>
+            <li>春潮自然：植物、光线与气候变化的微观观察</li>
+            <li>春潮器物：手作、家居与日常物件的质感表达</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=1100&q=80" alt="春潮专题中的自然花海照片，展示春日植物的色彩层次" loading="lazy" width="1100" height="733">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">INDEX</span>
+        <h2>春潮专题筛选与检索</h2>
+        <p>选择一个标签或输入关键词，快速定位你感兴趣的春潮内容。列表会实时响应，帮助你更高效地浏览专题。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="春潮专题标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="人像" aria-pressed="false">人像</button>
+          <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+          <button class="chip" data-filter="自然" aria-pressed="false">自然</button>
+          <button class="chip" data-filter="器物" aria-pressed="false">器物</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input type="search" id="topicSearch" placeholder="搜索春潮专题，例如：城市、花、光影" aria-label="搜索春潮专题">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tags="人像 自然" data-title="春潮人像：逆光里的温柔轮廓">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="春潮人像专题中的女性肖像，逆光勾勒出春日温柔轮廓" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">人像</span><span class="tag warm">逆光</span></div>
+            <h3>春潮人像：逆光里的温柔轮廓</h3>
+            <p>在春日午后三点的逆光里，我们邀请素人模特完成一组春潮人像创作，尝试用低对比的影调讲述松弛而真实的人物状态。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="城市 自然" data-title="春潮城市：公园长椅的午后">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="春日公园长椅与树影，呈现春潮城市专题的安静氛围" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">城市</span><span class="tag warm">公共空间</span></div>
+            <h3>春潮城市：公园长椅的午后</h3>
+            <p>城市里的春天往往藏在细小的角落。这一期春潮城市专题沿着公园步道行走，记录长椅、树影与散步者之间的微妙关系。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="自然 器物" data-title="春潮自然：一枝花的微距观察">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="微距拍摄的春潮自然花朵，花瓣纹理清晰可见" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">自然</span><span class="tag warm">微距</span></div>
+            <h3>春潮自然：一枝花的微距观察</h3>
+            <p>把视角拉近到叶片与花蕊之间，春潮自然专题用微距镜头呈现植物在季节交替时的细节与张力，让人重新理解“生长”这件事。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="器物 人像" data-title="春潮器物：手作陶瓷的春日色谱">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=900&q=80" alt="手作陶瓷器物摆放在自然光下，呈现春潮器物专题的温润材质" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">器物</span><span class="tag warm">手作</span></div>
+            <h3>春潮器物：手作陶瓷的春日色谱</h3>
+            <p>以釉色与手感为线索，春潮器物专题走访手作工作室，记录器物如何承载季节的色彩记忆，并进入日常生活的使用场景。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="城市 人像" data-title="春潮城市：街角咖啡店的人流光影">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="春潮城市专题中的街角咖啡店，春日阳光照亮室内外空间" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">城市</span><span class="tag warm">人文</span></div>
+            <h3>春潮城市：街角咖啡店的人流光影</h3>
+            <p>春日阳光穿过玻璃窗落在木桌上，人流与光影构成城市的春潮节奏。我们用纪实的方式记录一间街角小店的一天。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="自然 城市" data-title="春潮自然：雨后绿道的湿润空气">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80" alt="雨后春日绿道的湿润空气与雾气，呈现春潮自然专题的清新质感" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <div class="tag-list"><span class="tag">自然</span><span class="tag warm">雨后</span></div>
+            <h3>春潮自然：雨后绿道的湿润空气</h3>
+            <p>一场春雨过后，绿道上的雾气尚未散去。这一期春潮自然专题捕捉雨后的气味与湿度，呈现季节最柔软的一面。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的春潮专题，请尝试更换关键词或标签。</p>
+    </div>
+  </section>
+
+  <section class="section" style="background:linear-gradient(180deg,#f4faf8,#fff)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">NEWS</span>
+        <h2>春潮资讯：近期动态与活动</h2>
+        <p>了解春潮最近在做什么，以及即将到来的春季活动。点击右侧爱心，为感兴趣的春潮资讯点赞。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026.11.18</span>
+          <div>
+            <h3>春潮 2026 春季主题征集正式启动</h3>
+            <p>面向摄影师、设计师与内容创作者开放投稿，入选作品将进入春潮专题库并获得线下展览机会。</p>
+          </div>
+          <button class="like-btn" data-liked="false" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">128</span></button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.10.27</span>
+          <div>
+            <h3>春潮设计工作坊：低饱和配色的春日实践</h3>
+            <p>以春潮品牌视觉为案例，分享如何用有限的色彩建立稳定且具有季节感的识别体系。</p>
+          </div>
+          <button class="like-btn" data-liked="false" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">96</span></button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.09.30</span>
+          <div>
+            <h3>春潮影像沙龙回顾：把季节拍成故事</h3>
+            <p>三位摄影师围绕“春潮”展开对谈，讨论自然光、人物状态与叙事结构之间的关系。</p>
+          </div>
+          <button class="like-btn" data-liked="false" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">214</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">SERVICE</span>
+        <h2>春潮创作服务：从灵感到落地</h2>
+        <p>无论你正在筹备品牌春季企划，还是想完成一组个人影像作品，春潮都可以提供从内容策划到拍摄执行的完整支持。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" alt="春潮内容策划会议场景，团队在讨论春季企划方案" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <h3>春潮内容策划</h3>
+            <p>围绕春潮主题梳理内容结构与传播节奏，输出可执行的企划方案与视觉方向建议。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=900&q=80" alt="摄影师正在使用相机进行春潮主题拍摄，捕捉春日光线" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <h3>春潮影像拍摄</h3>
+            <p>由经验丰富的摄影团队执行拍摄，覆盖人像、产品、空间与纪录等类型，保交付的时间与质感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="春潮数字内容呈现，屏幕上展示春日主题的视觉页面" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <h3>春潮数字呈现</h3>
+            <p>将影像与文案整合为专题页面、社交媒体内容与线下物料，让春潮内容在多个场景保持一致表达。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:linear-gradient(180deg,#fff,#f4faf8)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>关于春潮的常见问题</h2>
+        <p>点击问题可展开查看解答。如果没有找到你需要的信息，欢迎通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">春潮品牌主要提供哪些类型的内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>春潮主要提供春日影像专题、春潮设计提案与生活方式类内容，同时承接品牌春季企划的策划与拍摄执行。内容形式包括图文专题、短视频脚本与线下展览物料。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">如何参与春潮的春季主题征集？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以在“春潮资讯”板块找到每期征集的说明，按要求提交作品链接与创作阐述。编辑团队会在收到后两周内完成初筛，并以邮件方式告知结果。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">春潮的拍摄服务可以覆盖哪些城市？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>春潮常驻团队覆盖多座主要城市，并支持跨城项目预约。若项目地点较远，我们会在前期沟通中一并确认差旅安排与拍摄日程。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">春潮专题中的图片可以转载吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>出现在春潮官方专题中的原创图片版权归春潮及创作者共同所有，如需转载或商用，请提前联系我们获取授权，并注明来源与作者信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>与春潮一起，把季节写成作品</h2>
+        <p>如果你有关于春季企划的想法，或希望了解更多春潮创作服务，欢迎留下需求，我们会在两个工作日内回复。</p>
+        <button class="btn btn-primary" id="shareBtn">分享本页 · 复制链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">春潮</div>
+        <p class="footer-desc">春潮品牌官方网站，专注春日影像、春潮设计与生活方式内容。我们用镜头与文字记录季节的变化，也愿每一次春潮都与更多人相遇。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌介绍</a></li>
+          <li><a href="#topics">影像专题</a></li>
+          <li><a href="#news">春潮资讯</a></li>
+          <li><a href="#service">创作服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系春潮</h3>
+        <ul>
+          <li><a href="mailto:hello@chunchao.example">hello@chunchao.example</a></li>
+          <li><a href="tel:+8612345678">+86 123 4567 8900</a></li>
+          <li>周一至周五 10:00 - 18:00</li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春潮 CHUNCHAO. 保留所有权利。</span>
+      <span>春潮 · 春日影像与生活美学</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(l){
+            if(l.getAttribute('href') === id){ l.setAttribute('aria-current','true'); }
+            else { l.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('topicSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = !q || title.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var countEl = btn.querySelector('.count');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        heart.textContent = '♡';
+        countEl.textContent = String(n - 1);
+      }else{
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        heart.textContent = '♥';
+        countEl.textContent = String(n + 1);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('春潮页面链接已复制，快去分享吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
